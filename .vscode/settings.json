@@ -1,0 +1,22 @@
+{
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+
+    "cmake.buildDirectory" : "${workspaceRoot}/out/build/${buildType}",
+    "cmake.options.statusBarVisibility": "visible",
+    "cmake.generator": "Unix Makefiles",
+    "cmake.options.advanced": {
+        "launch": {
+            "statusBarVisibility": "hidden",
+        },
+        "cpack": {
+            "statusBarVisibility": "hidden"
+        },
+        "workflow": {
+            "statusBarVisibility": "hidden"
+        }
+    },
+    "cmake.buildBeforeRun": true,
+    "cmake.configureArgs": [        
+        "-DPICO_BOARD=pico"
+    ]
+}
