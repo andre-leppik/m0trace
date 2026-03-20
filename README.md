@@ -1,5 +1,7 @@
 # **m0trace**
 
+![alt text](assets/perfetto-view.png)
+
 This a simple demo project to illustrate gcc's instrumentation function profiling for the Cortex M0 and M0+ controllers. The example is built with Pi Pico (RP2040).
 
 ## Quick Start
